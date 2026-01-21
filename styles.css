@@ -1,0 +1,87 @@
+:root {
+  --gold: #c9a64b;
+  --black: #0f0f0f;
+}
+
+body {
+  background: var(--black);
+  color: white;
+}
+
+/* HERO */
+.hero {
+  padding: 70px 0;
+  background: #000;
+  border-bottom: 1px solid rgba(201, 166, 75, 0.4);
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background: #000;
+}
+
+.section-title {
+  text-align: center;
+  font-weight: 800;
+  margin-bottom: 50px;
+}
+
+/* PLACEHOLDERS */
+.placeholder-box {
+  background: #1b1b1b;
+  border: 1px dashed rgba(201, 166, 75, 0.4);
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.h-200 {
+  height: 200px;
+}
+
+/* RESERVAS */
+.reservas-section {
+  background: #000;
+}
+
+.reservas-card {
+  max-width: 1200px;
+}
+
+/* SLOTS */
+.slot {
+  padding: 14px;
+  border-radius: 10px;
+  background: #1e1e1e;
+  border: 1px solid rgba(201, 166, 75, 0.4);
+  font-weight: 600;
+}
+
+.slot.available {
+  border-color: #28a745;
+}
+.slot.unavailable {
+  border-color: #dc3545;
+  opacity: 0.6;
+}
+
+/* BUTTON */
+.btn-warning {
+  background: var(--gold);
+  border: none;
+}
+.btn-warning:hover {
+  background: #a78839;
+}
+
+/* FOOTER */
+.footer {
+  padding: 20px 0;
+  background: #000;
+  border-top: 1px solid rgba(201, 166, 75, 0.4);
+  color: #777;
+}
